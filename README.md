@@ -5,7 +5,10 @@
 </a>
 
 Estimate woreda-level zero-dose prevalence and counts for the latest complete and validated year, with uncertainty, by integrating household survey, routine immunization, population and contextual data.
-
+ Techniques include 
+      -  small area estimation using DHS 
+      -  spatial mapping at woreda level using routine data
+      -  identifying woredas with high burden of zero dose 
 ## Project Organization
 
 ```
