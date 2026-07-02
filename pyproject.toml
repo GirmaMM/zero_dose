@@ -1,0 +1,41 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "zero_dose"
+version = "0.0.1"
+description = "Estimate woreda-level zero-dose prevalence and counts for the latest complete and validated year, with uncertainty, by integrating household survey, routine immunization, population and contextual data."
+authors = [
+  { name = "Team1" },
+]
+license = { file = "LICENSE" }
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
+dependencies = [
+    "loguru",
+    "mkdocs",
+    "pip",
+    "python-dotenv",
+    "ruff",
+    "tqdm",
+    "typer",
+]
+requires-python = "~=3.10.0"
+
+
+[tool.ruff]
+line-length = 99
+src = ["zero_dose"]
+include = ["pyproject.toml", "zero_dose/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["zero_dose"]
+force-sort-within-sections = true
+
